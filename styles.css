@@ -8,12 +8,12 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #fadce0;
+  background-color: #f6cbd1;
 }
 
 /* Semi-transparent container for better text readability */
 .container {
-  background-color: #ffb6c1;
+  background-color: #ffd3d9;
   border-radius: 15px;
   padding: 30px;
   text-align: center;
@@ -24,9 +24,9 @@ body {
 /* Header styling with a romantic font and text-shadow */
 .header_text {
   font-family: "Sacramento", cursive;
-  font-size: 48px;
+  font-size: 44px;
   margin-bottom: 20px;
-  color: #e91e63;
+  color: #f4145e;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
