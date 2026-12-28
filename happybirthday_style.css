@@ -1,0 +1,105 @@
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 36px 20px 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Nunito", sans-serif;
+  background: #ffb6c1 url("assets/images/background.jpg") center / cover fixed no-repeat;
+}
+
+.container {
+  width: min(680px, 92vw);
+  padding: 36px 30px;
+  text-align: center;
+  border-radius: 22px;
+  background: rgba(255, 235, 240, 0.91);
+  box-shadow: 0 14px 40px rgba(120, 35, 65, 0.22);
+  backdrop-filter: blur(5px);
+}
+
+.header_text {
+  margin: 0 0 14px;
+  color: #e91e63;
+  font-family: "Sacramento", cursive;
+  font-size: clamp(42px, 7vw, 64px);
+  line-height: 1.1;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.gif_container { text-align: center; }
+.gif_container img {
+  display: block;
+  width: min(100%, 420px);
+  max-height: 330px;
+  object-fit: contain;
+  margin: 12px auto 0;
+  border-radius: 14px;
+}
+
+.buttons {
+  position: fixed;
+  z-index: 5;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(260px, calc(100vw - 40px));
+  text-align: center;
+}
+
+.yes-button {
+  display: block;
+  width: 100%;
+  padding: 15px 30px;
+  border: 2px solid #e91e63;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff4f91, #e91e63);
+  color: #fff;
+  font: 800 20px "Nunito", sans-serif;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  box-shadow: 0 7px 0 #b9154b, 0 12px 22px rgba(185, 21, 75, 0.22);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.yes-button:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #ff79aa, #f02c75);
+  box-shadow: 0 11px 0 #b9154b, 0 17px 26px rgba(185, 21, 75, 0.28);
+}
+
+.yes-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #b9154b, 0 6px 12px rgba(185, 21, 75, 0.2);
+}
+
+.yes-button:focus-visible {
+  outline: 3px solid #7c1740;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  body { padding: 24px 14px 110px; }
+  .container { padding: 26px 18px; }
+  .buttons { bottom: 20px; }
+}
+
+.message {
+  margin: 8px auto 0;
+  max-width: 520px;
+  color: #8f2850;
+  font-size: clamp(16px, 2.5vw, 20px);
+  line-height: 1.6;
+}
+
+.signature {
+  margin: 18px 0 0;
+  color: #e91e63;
+  font-family: "Sacramento", cursive;
+  font-size: 36px;
+}
