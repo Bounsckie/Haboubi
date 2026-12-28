@@ -66,3 +66,31 @@ body {
     width: 80%;
   }
 }
+
+
+
+.buttons {
+  position: fixed;
+  z-index: 5;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(260px, calc(100vw - 40px));
+  text-align: center;
+}
+
+.yes-button {
+  display: block;
+  width: 100%;
+  padding: 15px 30px;
+  border: 2px solid #e91e63;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff4f91, #e91e63);
+  color: #fff;
+  font: 800 20px "Nunito", sans-serif;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  box-shadow: 0 7px 0 #b9154b, 0 12px 22px rgba(185, 21, 75, 0.22);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
